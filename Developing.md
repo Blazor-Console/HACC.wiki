@@ -14,4 +14,5 @@ $ cd /c/s
 $ git clone --recursive https://github.com/HACC-ers/HACC.Development
 $ cd HACC.Development
 $ ./setupKeybase.sh # sets up keybase remotes
+$ git submodule foreach git checkout main
 ```
