@@ -8,11 +8,21 @@ If you're on Windows, I ([@FreddieMercurial](https://github.com/FreddieMercurial
 - Visual studio likes to put things under ~/source/repos
 - [@FreddieMercurial](https://github.com/FreddieMercurial) likes to put things under /s (for source) due to long path name issues
 
-Git Bash:
-```
-$ cd /c/s 
-$ git clone --recursive https://github.com/HACC-ers/HACC.Development
-$ cd HACC.Development
-$ ./setupKeybase.sh # sets up keybase remotes
-$ git submodule foreach git checkout main
-```
+1) Change into source directory
+  - Git Bash:
+    ```
+    $ cd /c/s 
+    ```
+
+  - Linux:
+    ```
+    $ cd /s
+    ```
+
+2) Clone the repository
+  ```
+  $ git clone --recursive https://github.com/HACC-ers/HACC.Development
+  $ cd HACC.Development
+  $ ./setupKeybase.sh # sets up keybase remotes
+  $ git submodule foreach git checkout main
+  ```
