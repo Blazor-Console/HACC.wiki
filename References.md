@@ -1,0 +1,5 @@
+# Helpful References
+
+* https://docs.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/components
+* https://docs.microsoft.com/en-us/aspnet/core/blazor/components/lifecycle?view=aspnetcore-6.0
+* https://www.thinktecture.com/en/blazor/blazor-components-lifecycle-is-not-always-straightforward/
