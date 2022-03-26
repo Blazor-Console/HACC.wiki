@@ -1,5 +1,7 @@
 # Developing on HACC
 
+## Setting up the local dev environment
+
 You will be able to use HACC as a nuget package without checking out the toplevel development repository, but should you choose to make changes locally or contribute to HACC, you'll want to do a recursive clone of the HACC.Development repository.
 
 If you're on Windows, I ([@FreddieMercurial](https://github.com/FreddieMercurial)) highly recommend [Git for Windows](https://git-scm.com/downloads) which will give you a Git Bash available under Windows Terminal.
@@ -26,3 +28,7 @@ If you're on Windows, I ([@FreddieMercurial](https://github.com/FreddieMercurial
   $ ./setupKeybase.sh # sets up keybase remotes
   $ git submodule foreach git checkout main
   ```
+
+## Branch Structure
+
+![image](https://user-images.githubusercontent.com/63464503/160244735-35cf9194-3d39-418c-904e-8cee3b786fa8.png)
