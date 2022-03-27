@@ -6,3 +6,4 @@
 * https://bunit.dev/docs/interaction/trigger-renders.html
 * https://devblogs.microsoft.com/dotnet/do-more-with-patterns-in-c-8-0/
   - ```is { }```
+* https://garywoodfine.com/how-to-use-github-actions-to-build-deploy-github-nuget-packages/
