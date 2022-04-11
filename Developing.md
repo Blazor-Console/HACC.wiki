@@ -29,6 +29,9 @@ If you're on Windows, I ([@FreddieMercurial](https://github.com/FreddieMercurial
   $ git submodule foreach git checkout main
   ```
 
+3) Install npm (for canvas)
+  - [Node.JS](https://nodejs.org/en/download/)
+
 ## Branch Structure
 
 ![image](https://user-images.githubusercontent.com/63464503/160244735-35cf9194-3d39-418c-904e-8cee3b786fa8.png)
