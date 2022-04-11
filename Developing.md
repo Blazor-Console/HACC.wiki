@@ -23,9 +23,9 @@ If you're on Windows, I ([@FreddieMercurial](https://github.com/FreddieMercurial
 
 2) Clone the repository
   ```
-  $ git clone --recursive https://github.com/HACC-ers/HACC.Development
-  $ cd HACC.Development
-  $ ./setupKeybase.sh # sets up keybase remotes
+  $ git clone --recursive https://github.com/Blazor-Console/HACC
+  $ cd HACC
+  $ # broken for now; ./setupKeybase.sh # sets up keybase remotes
   $ git submodule foreach git checkout main
   ```
 
