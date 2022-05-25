@@ -31,6 +31,8 @@ If you're on Windows, I ([@FreddieMercurial](https://github.com/FreddieMercurial
 
 3) Install npm (for canvas)
   - [Node.JS](https://nodejs.org/en/download/)
+  - If you are installing Node.js on windows for the first time then you must restart before HACC.Demo builds.
+    The installer doesn't prompt for restart and the error is a bit cryptic for the solution "the command npm install exited with code 9009"
 
 ## Branch Structure
 
