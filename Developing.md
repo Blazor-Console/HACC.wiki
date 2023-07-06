@@ -8,7 +8,7 @@ If you're on Windows, I ([@JessicaMulein](https://github.com/JessicaMulein)) hig
 
 - Rider likes to put things under ~/RiderProjects/ (I think)
 - Visual studio likes to put things under ~/source/repos
-- [@FreddieMercurial](https://github.com/FreddieMercurial) likes to put things under /s (for source) due to long path name issues
+- [@JessicaMulein](https://github.com/JessicaMulein) likes to put things under /s (for source) due to long path name issues
 
 1) Change into source directory
   - Git Bash:
